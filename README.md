@@ -13,9 +13,14 @@ An end-to-end data analytics project examining customer churn patterns, revenue 
 
 ## Dashboard Structure
 - **Page 1 — Executive Overview:** Core KPIs (Total Customers, Churned Customers, Churn Rate, Lost MRR, Avg Tenure), churn by contract and tenure group, and a top churn indicators summary.
-![](https://github.com/shreyxs004/Customer-Churn-Analysis/blob/main/powerbi/Executive%20Overview.png)  
+![](https://github.com/shreyxs004/Customer-Churn-Analysis/blob/main/powerbi/Executive%20Overview.png)
+
+
 - **Page 2 — Churn Drivers & Segments:** Payment method impact, demographic churn heatmap (Senior Citizen vs. Dependents/Partner), service add-ons vs. churn combo chart, and Key Influencers analysis.
 ![](https://github.com/shreyxs004/Customer-Churn-Analysis/blob/main/powerbi/Churn%20%26%20Segment.png)
+
+
+
 - **Page 3 — Financial & Service Risk:** Historical vs. monthly revenue exposure, internet/support risk matrix, monthly vs. total charges scatter analysis, and an active **Customer Retention Priority List**.
 ![](https://github.com/shreyxs004/Customer-Churn-Analysis/blob/main/powerbi/Finance%20%26%20Service%20Risk.png)
 
